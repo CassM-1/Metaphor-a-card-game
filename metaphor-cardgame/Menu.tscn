@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://biyhn1pei3r6p"]
+
+[ext_resource type="Script" uid="uid://dq5kiolkelw5y" path="res://killbutton.cs" id="1_uubjt"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Button" type="Button" parent="."]
+offset_left = 21.0
+offset_top = 12.0
+offset_right = 291.0
+offset_bottom = 177.0
+text = "Kill Button"
+script = ExtResource("1_uubjt")
+
+[connection signal="pressed" from="Button" to="Button" method="pressed"]
